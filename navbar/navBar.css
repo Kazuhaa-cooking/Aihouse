@@ -1,0 +1,102 @@
+
+.navBar{
+    position: fixed;
+    top:0;
+    left:0;
+    right:0;
+    z-index:100;
+    height:66px;
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+    padding: 0 2.2rem;
+    background: rgba(255, 253, 253, 0.608);
+    backdrop-filter: blur(22px);
+    border-bottom: 1px solid rgba(249,115,22,0.13);
+}
+.navBarLogo{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    cursor: pointer;
+    gap: 0.2rem;
+    min-width:279px;
+}
+.navBarLogo img{
+    height:40px;
+    width:40px;
+}
+.grn{
+    color:#006633;
+}
+.orng{
+    color: #ff6b00;
+}
+
+.pages{
+    display: flex;
+    gap: 15px;
+
+}
+.pages a{
+    color:black;
+    padding:5px 10px;
+    text-decoration: none;
+    border-radius: 15px;
+    transition: 0.2s;
+}
+.navbBarBtns{
+    display: flex;
+    gap: 10px;
+}
+.navbBarBtns button{
+    padding: 3px 5px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+    color:white;
+    border-color:#ff7e21;
+    background-color: #ff7e21;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 90px;
+    height: 40px;
+    border: none;
+    transition: all 0.2s;
+}
+
+
+.pages a:hover{
+    background-color: #ff842d;
+    color: white;
+    transform: scale(1.0);
+}
+
+.navbBarBtns button:hover{
+    box-shadow: 0 0 10px 0px rgb(53, 255, 53);
+    background-color: #fc944a;
+    scale:1.01;
+}
+
+.navbBarBtns button:active{
+    background-color:#feb179;
+    transform: scale(0.97);
+}
+
+.navBarBtns button i{
+    color: white;
+    margin-right: 5px;
+}
+#registerbtn{
+    outline: none;
+    background-color: #41de7b;
+    transition: all 0.2s;
+}
+
+
+#registerbtn:hover{
+    box-shadow: 0 0 10px 0px #ff842d;
+    background-color: #6dd694;
+    scale:1.01;
+}
